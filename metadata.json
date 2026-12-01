@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Pavilions — Marriage Hall Booking Management",
+  "description": "Real-world marriage hall booking platform and operations console with live availability calendar, double-booking conflict checks, catering/decor estimation, payment tracking, and structured reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
